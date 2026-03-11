@@ -37,7 +37,7 @@
 		{name}
 		bind:value
 		{disabled}
-		class="scrollbar-terminal caret-block h-full w-full resize-none overflow-x-auto overflow-y-auto bg-black p-2 font-mono text-sm leading-6 whitespace-nowrap text-white outline-none"
+		class="scrollbar-terminal caret-block h-full w-full resize-none overflow-x-auto overflow-y-auto bg-backdrop p-2 font-mono text-sm leading-6 whitespace-nowrap text-content outline-none"
 		placeholder="ENTER CODE HERE"
 		spellcheck="false"
 		maxlength="9999"

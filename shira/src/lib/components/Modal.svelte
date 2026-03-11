@@ -25,13 +25,13 @@
 {#if isOpen}
 	<button
 		aria-label="Close Modal"
-		class="fixed inset-0 z-100 grid place-items-center bg-black/80 p-4 backdrop-blur-sm"
+		class="fixed inset-0 z-100 grid place-items-center bg-backdrop/80 p-4 backdrop-blur-sm"
 		onclick={onClose}
 	>
 		<div
-			class="grid h-[80vh] w-[80vw] grid-rows-[1fr_auto] overflow-auto border-2 border-primary bg-black"
+			class="grid h-[80vh] w-[80vw] grid-rows-[1fr_auto] overflow-auto border-2 border-primary bg-backdrop"
 		>
-			<div class="p-6 font-mono text-white">
+			<div class="p-6 font-mono text-content">
 				<div class="relative z-10">
 					<h3 class="mb-4 border-b-2 border-primary-dark pb-2 text-xl uppercase">
 						Welcome to WGSL Shader Lab
