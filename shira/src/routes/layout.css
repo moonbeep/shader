@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@theme {
+	/*Dark theme: Default*/
+	--color-content: var(--color-white);
+	--color-subtext: var(--color-zinc-500);
+
+	--color-primary-light: var(--color-zinc-300);
+	--color-primary: var(--color-zinc-500);
+	--color-primary-dark: var(--color-zinc-800);
+	--color-backdrop: var(--color-black);
+}
+
+@custom-variant light (&:where(.light, .light *));
